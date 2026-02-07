@@ -2,7 +2,7 @@
 
 LMIC is a DC Linear Motor IoT Controller, based on an ESP8266, with Hardware Safety Features.  This board is designed to interface any Home Automation System.
 
-Beta Board
+### Beta Board
 ![Display-Type-B](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%201A%20HIGH.jpg?raw=true)
 
 
@@ -18,7 +18,7 @@ An OPTO sensor input is provided for Solar Tracking, so you may connect a daylig
 
 An I2C 2.54mm header is provided in the middle of the board, which will allow an OLED display (such as a SSD1306 I2C), to be directly mounted / connected on the board.  OLED not included.
 
-Beta Board
+### Beta Board
 ![Display-Type-B](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%20LMIC.jpg?raw=true)
 
 **Principle Safety Requirements**
@@ -33,12 +33,12 @@ Linear motors have an incredible torque and with the added extremes of weather o
 - Plug in an external I2C temperature sensor for separate measuring ambient temperature
 - The dedicated hardware safety circuit included on the board sets a flag to a GPIO, on an alert trip. From this alert signal you can then action as needed – ideally STOP!
 
-**Solar Tracking**
+####  **Solar Tracking**
 
 Beta Board
 ![Display-Type-B](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/LMIC%20Solar%20Panel%20Tasmota%20Test%20-%20Box.jpg?raw=true)
 
-Beta Test Setup
+####  Beta Test Setup - which could be used on buildings and boats.
 ![Display-Type-B](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/LMIC%20Solar%20Panel%20Tasmota%20Test%20-%20Overview.jpg?raw=true)
 
 In controlling Solar Panels, a nice to have feature is not only integration into the Home Automation system, but also to maximise the sunlight light and protect from high winds. This in in effect Solar Tracking.
