@@ -12,7 +12,7 @@ The board has three DC Linear Motor Outputs (all paralleled to the L6205 Dual DM
 
 - Low voltage DC input (10-32V), is fed via the terminal block (not populated), or you may optionally solder the power supply cable tails directly to the PCB.
 - On-board 3V3 Buck Regulator
-- Solar Panel Tracking maybe used using the OPTO input.
+- Solar Panel Tracking may be used using the OPTO input.
 - Hardware Safety Circuit.
 - Power for the board may be provided via the Micro USB (for flashing, debugging etc.).  
 
@@ -63,7 +63,7 @@ All test code is OPEN SOURCE and although is is not intended for real world use,
 Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
