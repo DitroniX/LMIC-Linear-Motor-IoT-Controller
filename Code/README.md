@@ -3,14 +3,31 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [LMIC-1 Test Code Bring Up Hardware Test](LMIC-1_Test_Code_Bring_Up_Hardware_Test/) | Arduino sketches. |
-| [LMIC-1 Test Code I2C Scanner](LMIC-1_Test_Code_I2C_Scanner/) | Arduino sketches. |
-| [LMIC-1 Test Code Motor Test](LMIC-1_Test_Code_Motor_Test/) | Arduino sketches. |
-| [LMIC-1 Test Code OLED](LMIC-1_Test_Code_OLED/) | Arduino sketches. |
-| [LMIC-1 Test Code Status LED](LMIC-1_Test_Code_Status_LED/) | Arduino sketches. |
-| [LMIC-1 Test Code Tasmota](LMIC-1_Test_Code_Tasmota/) | Supporting files and documentation. |
+| [LMIC-1 Test Code Bring Up Hardware Test](LMIC-1_Test_Code_Bring_Up_Hardware_Test/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [LMIC-1 Test Code I2C Scanner](LMIC-1_Test_Code_I2C_Scanner/) | List addresses that acknowledge on the I²C bus. |
+| [LMIC-1 Test Code Motor Test](LMIC-1_Test_Code_Motor_Test/) | Exercise the motor output in a controlled bench setup. |
+| [LMIC-1 Test Code Status LED](LMIC-1_Test_Code_Status_LED/) | Exercise the named onboard indicator LED. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [LMIC-1 Test Code OLED](LMIC-1_Test_Code_OLED/) | Exercise the OLED display and verify the output shown. |
+
+### Integrations and applications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [LMIC-1 Test Code Tasmota](LMIC-1_Test_Code_Tasmota/) | Tasmota example files for this board. |
 <!-- /ditronix-code-index -->
 
 **LMIC ESP8266 Linear Motor IoT Controller**
