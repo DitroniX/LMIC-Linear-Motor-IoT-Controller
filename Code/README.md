@@ -1,3 +1,18 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [LMIC-1 Test Code Bring Up Hardware Test](LMIC-1_Test_Code_Bring_Up_Hardware_Test/) | Arduino sketches. |
+| [LMIC-1 Test Code I2C Scanner](LMIC-1_Test_Code_I2C_Scanner/) | Arduino sketches. |
+| [LMIC-1 Test Code Motor Test](LMIC-1_Test_Code_Motor_Test/) | Arduino sketches. |
+| [LMIC-1 Test Code OLED](LMIC-1_Test_Code_OLED/) | Arduino sketches. |
+| [LMIC-1 Test Code Status LED](LMIC-1_Test_Code_Status_LED/) | Arduino sketches. |
+| [LMIC-1 Test Code Tasmota](LMIC-1_Test_Code_Tasmota/) | Supporting files and documentation. |
+<!-- /ditronix-code-index -->
+
 **LMIC ESP8266 Linear Motor IoT Controller**
 
 ------------
@@ -51,4 +66,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
