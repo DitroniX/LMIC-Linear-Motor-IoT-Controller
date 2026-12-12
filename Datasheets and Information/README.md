@@ -1,3 +1,46 @@
+# LMIC Linear Motor Actuator Controller datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[LMIC Linear Motor Actuator Controller documentation](https://ditronix.github.io/projects/lmic/) · [Certification](../Certification/README.md)
+
+## Datasheets, manuals and reference PDFs
+
+- [Ai-Thinker ESP-12S Datasheet](Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [AP63203WU-7 3v3 2A 32V Datasheet](AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [CH340 USB UART Interface Datasheet](CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [L6205 DMOS Dual Full Bridge 52V 5.6A Datasheet](L6205%20DMOS%20Dual%20Full%20Bridge%2052V%205.6A%20Datasheet.pdf)
+
+## Board graphics and illustrations
+
+- [DitroniX.net STEM IoT eBay](DitroniX.net%20STEM%20IoT%20eBay.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 OLED - 1A HIGH](LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%201A%20HIGH.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 OLED - 1B HIGH](LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%201B%20HIGH.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 OLED - CHECK FAULT](LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%20CHECK%20FAULT.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 OLED - Fault](LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%20Fault.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 OLED - LATCHED](LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%20LATCHED.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 OLED - LMIC](LMIC%20ESP8266%20SDK%20v1%202211-105%20OLED%20-%20LMIC.jpg)
+- [LMIC ESP8266 SDK v1 2211-105 PCB 3D Bottom Angled](LMIC%20ESP8266%20SDK%20v1%202211-105%20PCB%203D%20Bottom%20Angled.png)
+- [LMIC ESP8266 SDK v1 2211-105 PCB 3D Bottom](LMIC%20ESP8266%20SDK%20v1%202211-105%20PCB%203D%20Bottom.png)
+- [LMIC ESP8266 SDK v1 2211-105 PCB 3D Top Angled](LMIC%20ESP8266%20SDK%20v1%202211-105%20PCB%203D%20Top%20Angled.png)
+- [LMIC ESP8266 SDK v1 2211-105 PCB 3D Top](LMIC%20ESP8266%20SDK%20v1%202211-105%20PCB%203D%20Top.png)
+- [LMIC ESP8266 SDK v1 2211-105 PCB Components](LMIC%20ESP8266%20SDK%20v1%202211-105%20PCB%20Components.png)
+- [LMIC ESP8266 SDK v1 2211-105 Schematic](LMIC%20ESP8266%20SDK%20v1%202211-105%20Schematic.png)
+- [LMIC ESP8266 SDK v1 2212-105 Enclosure](LMIC%20ESP8266%20SDK%20v1%202212-105%20Enclosure.jpg)
+- [LMIC ESP8266 SDK v1 2212-106 OLED Example 1](LMIC%20ESP8266%20SDK%20v1%202212-106%20OLED%20Example%201.jpg)
+- [LMIC ESP8266 SDK v1 2212-106 OLED Example 2](LMIC%20ESP8266%20SDK%20v1%202212-106%20OLED%20Example%202.jpg)
+- [LMIC ESP8266 SDK v1 2212-106 OLED Example 3](LMIC%20ESP8266%20SDK%20v1%202212-106%20OLED%20Example%203.jpg)
+- [LMIC ESP8266 SDK v1 2212-106 OLED Example 4](LMIC%20ESP8266%20SDK%20v1%202212-106%20OLED%20Example%204.jpg)
+- [LMIC ESP8266 SDK v1 2212-106 PCB Components](LMIC%20ESP8266%20SDK%20v1%202212-106%20PCB%20Components.png)
+- [LMIC ESP8266 SDK v1 2212-106 Schematic](LMIC%20ESP8266%20SDK%20v1%202212-106%20Schematic.png)
+- [LMIC Solar Panel Tasmota Test - Box](LMIC%20Solar%20Panel%20Tasmota%20Test%20-%20Box.jpg)
+- [LMIC Solar Panel Tasmota Test - Overview](LMIC%20Solar%20Panel%20Tasmota%20Test%20-%20Overview.jpg)
+- [LMIC-1-ESP8266 SDK - Shipping](LMIC-1-ESP8266%20SDK%20-%20Shipping.jpg)
+
+## Repository notes
+
 **LMIC ESP8266 Linear Motor IoT Controller**
 
 ------------
@@ -7,7 +50,7 @@ This folder contains applicable datasheets and LMIC design information.
 
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -23,26 +66,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · LMIC Linear Motor Actuator Controller
