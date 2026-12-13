@@ -1,3 +1,5 @@
+**Arduino IDE board** · Choose the profile matching your ESP8266 board. For a D1 mini, select **LOLIN(WEMOS) D1 R2 & mini**. Open the example sketch and select the connected port.
+
 <!-- ditronix-code-index -->
 ## Example index
 
