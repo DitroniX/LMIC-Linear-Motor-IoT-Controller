@@ -87,3 +87,16 @@ Code/
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
 
+
+## Firmware tree
+
+```text
+Code/
+├── LMIC-1_Test_Code_Bring_Up_Hardware_Test/
+├── LMIC-1_Test_Code_I2C_Scanner/
+├── LMIC-1_Test_Code_Motor_Test/
+├── LMIC-1_Test_Code_OLED/
+├── LMIC-1_Test_Code_Status_LED/
+├── LMIC-1_Test_Code_Tasmota/
+```
+
