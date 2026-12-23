@@ -5,7 +5,7 @@ LMIC is a DC Linear Motor IoT Controller, based on an ESP8266, with Hardware Saf
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/lmic/) · [Code docs](https://docs.ditronix.net/code/LMIC-Linear-Motor-IoT-Controller/) · [GitHub Wiki](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki) · [Discussions](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/discussions)
+[Project overview](https://docs.ditronix.net/projects/lmic/) · [Code docs](https://docs.ditronix.net/code/LMIC-Linear-Motor-IoT-Controller/) · [GitHub Wiki](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki/Updates) · [Discussions](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/discussions)
 <!-- /ditronix-guide-links -->
 
 This board has now been moved to [WREN](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation)

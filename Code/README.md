@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **LMIC Linear Motor Actuato
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/lmic/) · [GitHub Wiki](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki) · [Discussions](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/discussions)
+[Project overview](https://docs.ditronix.net/projects/lmic/) · [GitHub Wiki](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki/Updates) · [Discussions](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Getting started
