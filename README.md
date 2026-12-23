@@ -1,12 +1,30 @@
-## LMIC Linear Motor IoT Controller
+# LMIC Linear Motor IoT Controller
 
-LMIC is a DC Linear Motor IoT Controller, based on an ESP8266, with Hardware Safety Features.  This board is designed to interface any Home Automation System.
+<!-- ditronix-project-overview -->
+LMIC is an ESP8266-based DC linear-motor controller project with hardware monitoring and home-automation interfaces.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/lmic/) · [Code docs](https://docs.ditronix.net/code/LMIC-Linear-Motor-IoT-Controller/) · [GitHub Wiki](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/wiki/Updates) · [Discussions](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Controller | ESP8266. |
+| Motor drive | L6205 bridge driver with parallel output connections. |
+| Monitoring | Hardware alert circuit and documented protection features. |
+| Sensors | Optical input and I²C peripheral/display connections. |
+| Power | Low-voltage DC input; follow the board revision limits. |
+<!-- /ditronix-project-at-a-glance -->
+
+LMIC is a DC Linear Motor IoT Controller, based on an ESP8266, with Hardware Safety Features.  This board is designed to interface any Home Automation System.
+
+
 
 This board has now been moved to [WREN](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation)
 
