@@ -33,7 +33,7 @@ const int LoopDelay = 1; // Loop Delay in Seconds
 // Variables
 float TestCount = 0;
 
-// OLED Instance. You will need to select your OLED Display.Â 
+// OLED Instance. You will need to select your OLED Display.
 // Uncomment/Comment as needed.
 //GyverOLED<SSD1306_128x32, OLED_BUFFER> oled; // 0.6" Lower Resolution
 //GyverOLED<SSD1306_128x32, OLED_NO_BUFFER> oled;

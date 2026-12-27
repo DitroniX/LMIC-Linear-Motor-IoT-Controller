@@ -31,7 +31,7 @@
 // Libraries
 #include <GyverOLED.h>  // Download via Managed Libraries
 
-// OLED Instance. You will need to select your OLED Display.Â 
+// OLED Instance. You will need to select your OLED Display.
 // Uncomment/Comment as needed.
 //GyverOLED<SSD1306_128x32, OLED_BUFFER> oled; // 0.6" Lower Resolution
 //GyverOLED<SSD1306_128x32, OLED_NO_BUFFER> oled;
